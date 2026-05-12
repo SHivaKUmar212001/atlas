@@ -1,0 +1,28 @@
+[llm]
+primary = "claude"
+claude_model = "claude-sonnet-4-7"
+ollama_model = "llama3.2:3b"
+offline_after_failures = 2
+
+[interface]
+mode = "tray_popup"
+hotkey = "ctrl+space"
+wake_word = "atlas"
+tts_voice = "en-IN-NeerjaNeural"
+
+[memory]
+chroma_path = "data/chroma"
+sqlite_path = "data/atlas.db"
+indexed_dirs = ["C:/Users/Shiba/Documents", "D:/projects"]
+retention_days = 30
+
+[permissions]
+auto_allow_safe = true
+auto_allow_writes = false
+auto_allow_destructive = false
+remember_domain_grants = true
+
+[crew]
+enable = true
+max_parallel_waves = 4
+step_budget = 25
